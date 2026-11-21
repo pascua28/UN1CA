@@ -1,7 +1,7 @@
-From 680eb608b95cd547febac0a0f9f7cd63ebd00696 Mon Sep 17 00:00:00 2001
+From ce463147e59346689ac0d2c4679e68c157b4ca14 Mon Sep 17 00:00:00 2001
 From: At30c <PabloAtsoc9993@outlook.com>
 Date: Wed, 16 Sep 2026 00:41:28 -0300
-Subject: [PATCH 1/2] Introduce KeyboxImitationHooks
+Subject: [PATCH] Introduce KeyboxImitationHooks
 
 ---
  .../android/security/KeyStore2.smali          |    8 +-
@@ -24,8 +24,8 @@ Subject: [PATCH 1/2] Introduce KeyboxImitationHooks
  .../KeyboxOperationUtils$SignOperation.smali  |  271 ++
  .../mesalabs/unica/KeyboxOperationUtils.smali |  158 +
  ...eyboxUtils$$ExternalSyntheticLambda0.smali |   30 +
- .../io/mesalabs/unica/KeyboxUtils.smali       | 2372 +++++++++++
- 21 files changed, 11637 insertions(+), 28 deletions(-)
+ .../io/mesalabs/unica/KeyboxUtils.smali       | 2378 +++++++++++
+ 21 files changed, 11643 insertions(+), 28 deletions(-)
  create mode 100644 smali_classes7/io/mesalabs/unica/IKeyboxProvider.smali
  create mode 100644 smali_classes7/io/mesalabs/unica/KeyProviderManager$DefaultKeyboxProvider.smali
  create mode 100644 smali_classes7/io/mesalabs/unica/KeyProviderManager-IA.smali
@@ -9725,10 +9725,10 @@ index 00000000..ad520932
 +.end method
 diff --git a/smali_classes7/io/mesalabs/unica/KeyboxUtils.smali b/smali_classes7/io/mesalabs/unica/KeyboxUtils.smali
 new file mode 100644
-index 00000000..c6bc67e8
+index 00000000..b0c81ea7
 --- /dev/null
 +++ b/smali_classes7/io/mesalabs/unica/KeyboxUtils.smali
-@@ -0,0 +1,2372 @@
+@@ -0,0 +1,2378 @@
 +.class final Lio/mesalabs/unica/KeyboxUtils;
 +.super Ljava/lang/Object;
 +.source "KeyboxUtils.java"
@@ -11218,22 +11218,27 @@ index 00000000..c6bc67e8
 +    return v0
 +
 +    :pswitch_0
-+    const v0, 0x27100
++    const v0, 0x1fbd0
 +
 +    return v0
 +
 +    :pswitch_1
-+    const v0, 0x249f0
-+
-+    return v0
-+
-+    :pswitch_2
 +    const v0, 0x222e0
 +
 +    return v0
 +
++    :pswitch_2
++    const v0, 0x249f0
++
++    return v0
++
 +    :pswitch_3
-+    const v0, 0x1fbd0
++    const v0, 0x27100
++
++    return v0
++
++    :pswitch_4
++    const v0, 0x29810
 +
 +    return v0
 +
@@ -11241,10 +11246,11 @@ index 00000000..c6bc67e8
 +
 +    :pswitch_data_0
 +    .packed-switch 0x21
-+        :pswitch_3
-+        :pswitch_2
-+        :pswitch_1
 +        :pswitch_0
++        :pswitch_1
++        :pswitch_2
++        :pswitch_3
++        :pswitch_4
 +    .end packed-switch
 +.end method
 +
