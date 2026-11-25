@@ -4,7 +4,7 @@
 # Only the below variable(s) need to be changed!
 VERSION_MAJOR=4
 VERSION_MINOR=0
-VERSION_PATCH=0-unofficial
+VERSION_PATCH=4-unofficial
 
 # The below variables will be generated automatically
 #
